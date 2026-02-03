@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff4f8b, #ffd1e3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contenedor {
+  background: #ffffff;
+  width: 90%;
+  max-width: 380px;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.slide {
+  display: none;
+  animation: aparecer 0.5s ease;
+}
+
+.slide.activo {
+  display: block;
+}
+
+/* TITULOS */
+h1 {
+  color: #ff4f8b;
+  margin-bottom: 15px;
+}
+
+/* TEXTO */
+p {
+  color: #111111;
+  line-height: 1.6;
+}
+
+/* FIRMA */
+.firma {
+  margin-top: 15px;
+  font-style: italic;
+  color: #111111;
+}
+
+/* BOTÓN GENERAL */
+button {
+  margin-top: 25px;
+  padding: 12px 24px;
+  border: none;
+  background: #111111;
+  color: #ffffff;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ff4f8b;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* ANIMACIÓN */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* IMÁGENES Y GIFS LOCALES */
+.imagen {
+  width: 100%;
+  max-width: 260px;
+  margin: 15px auto;
+  display: block;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* GIFs DE TENOR */
+.tenor-gif-embed {
+  max-width: 260px;
+  margin: 15px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* BOTONES DMC */
+#dmc-slide button {
+  margin: 10px;
+  padding: 12px 22px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+/* BOTON SI */
+#btn-si {
+  background: #ff4f8b;
+  color: white;
+}
+
+#btn-si:hover {
+  transform: scale(1.1);
+}
+
+/* BOTON NO */
+#btn-no {
+  background: #111111;
+  color: white;
+}
+
+#btn-no:hover {
+  transform: scale(0.95);
+  opacity: 0.85;
+}
+
+/* TEXTO CAMBIANTE DMC */
+#dmc-texto {
+  font-weight: bold;
+  margin: 15px 0;
+  transition: all 0.3s ease;
+}
+
+/* SLIDE CELEBRACION */
+#celebracion {
+  background: linear-gradient(135deg, #ff4f8b, #ffd1e3);
+  color: white;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+#celebracion h1,
+#celebracion p {
+  color: white;
+}
+
+/* SLIDE TRISTE */
+#triste {
+  background: #111111;
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+}
+
+#triste h1,
+#triste p {
+  color: #ffffff;
+}
